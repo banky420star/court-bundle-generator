@@ -1,0 +1,38 @@
+# Python virtual environment
+.bundle_venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Large files - GitHub 100MB limit
+*.pdf
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.m4v
+*.webm
+
+# Evidence directories (privacy protection)
+FINAL_EVIDENCE_ARCHIVE_*/
+Hudson_Fisher_Evidence_Bundle_*/
+
+# Build outputs (large files)
+Bundle_Output_*/
+Bundle_Package*/
+finished/
+
+# Personal information
+*.txt
+
+# Python virtual environment
+.bundle_venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# System files
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
